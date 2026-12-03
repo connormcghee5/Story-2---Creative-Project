@@ -50,10 +50,10 @@
 
   <!-- Div tag is used to create the top bar -->
   <div class="top-bar">
-    <h1>P3471: Digital Tools and Data Journalism - Assessment 2:Creative Project - Option 1</h1>
+    <h1>P3471: Digital Tools and Data Journalism - Assessment 2:Creative Project - Option 2</h1>
   </div>
   <div class="main-content">
-
+<p>B<> The Empty Storefront Effect: Is Scotland's High Street Dying or Changing?</p>
 
 
 
